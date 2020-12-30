@@ -14,4 +14,3 @@ It is a fully functional recreation of the 'project hamster extension' from gnom
 # Binaries, distributions
 - [Arch Linux AUR](https://aur.archlinux.org/packages/xfce4-hamster-plugin/)
 - [Fedora](https://bodhi.fedoraproject.org/updates/?packages=xfce4-hamster-plugin)
-- [Ubuntu PPA](https://launchpad.net/~xubuntu-dev/+archive/ubuntu/extras/)
